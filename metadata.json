@@ -1,0 +1,6 @@
+{
+  "name": "دعوة فرح خالد ومريم",
+  "description": "دعوة زفاف خالد ومريم - الجمعة 1 يناير 2027، الساعة 8:00 مساءً في قاعات نادي الأطباء بالإسكندرية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
