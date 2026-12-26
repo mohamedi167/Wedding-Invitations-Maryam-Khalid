@@ -56,7 +56,7 @@ export const DressCodeSection: React.FC = () => (
     </div>
 
     <div className="relative z-10 flex flex-col items-center gap-8 w-full">
-      <SwatchRow label="للحريم" colors={DRESS_CODE_WOMEN} />
+      <SwatchRow label="للبنات" colors={DRESS_CODE_WOMEN} />
       <div className="w-2/3 max-w-[260px] h-px bg-gradient-to-r from-transparent via-[#D4AF37]/45 to-transparent" />
       <SwatchRow label="للرجالة" colors={DRESS_CODE_MEN} />
     </div>
