@@ -126,7 +126,8 @@ export default function App() {
 
     const prefersReduced =
       typeof window !== 'undefined' &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.matchMedia('(prefers-reduced-motion: reduce), (pointer: coarse)')
+        .matches;
 
     const sections = Array.from(
       root.querySelectorAll<HTMLElement>('.scroll-focus')
@@ -229,7 +230,7 @@ export default function App() {
   return (
     <div
       dir="rtl"
-      className="relative min-h-[100dvh] w-full bg-[#6D0F24] text-[#D4AF37] overflow-x-hidden"
+      className="relative min-h-[100dvh] w-full bg-[#6D0F24] text-[#D4AF37] overflow-x-clip"
     >
       {/* Background wedding audio (song.mp3 placed alongside index.html) */}
       <audio
